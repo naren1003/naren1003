@@ -91,7 +91,7 @@
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=naren1003&show_icons=true&theme=nord)
+![GitHub Stats](https://vercel.app)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=naren1003&theme=nord)
 
