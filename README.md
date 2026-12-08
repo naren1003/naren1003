@@ -69,9 +69,7 @@
 
 <h3 align="center">🏅 LeetCode Badges</h3>
 
-<p align="center">
-  ![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Narendra_G_S&animated=true&v=2)
-</p>
+![LeetCode Badges](https://leetcode-badge-showcase.vercel.app/api?username=Narendra_G_S&animated=true&v=2)
 
 ## 🏅 Certifications & Achievements
 
