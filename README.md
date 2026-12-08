@@ -69,13 +69,8 @@
 
 <h3 align="center">🏅 LeetCode Badges</h3>
 
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S" alt="LeetCode Badges" />
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&animated=true" alt="LeetCode Badges" />
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&filter=annual" alt="Annual Badges" />
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&filter=submission" alt="Submission Badges" />
-
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=Narendra_G_S&animated=true&refresh=20261208" alt="LeetCode Badges" />
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&animated=true" alt="LeetCode Badges" />
 </p>
 
 
