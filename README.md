@@ -116,6 +116,3 @@ Check out my repositories to explore projects involving:
 ---
 
 ⭐ *Learning continuously. Building consistently. Improving every day.*
-
-<img src="https://leetcode-badge-showcase.vercel.app/api?username={NARENDRA_G_S}&filter={annual}" alt="LeetCode Badges" />
-<img src="https://leetcode-badge-showcase.vercel.app/api?username={NARENDRA_G_S}&filter={submission}" alt="LeetCode Badges" />
