@@ -91,11 +91,11 @@
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://vercel.app)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=naren1003&show_icons=true&theme=nord)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=naren1003&theme=nord)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=naren1003&layout=compact&theme=nord)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=naren1003&layout=compact&theme=nord)
 
 ## 🔥 Featured Projects
 
