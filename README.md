@@ -86,6 +86,7 @@
   <img width="120" height="120" alt="aws-certified-cloud-practitioner" src="https://github.com/user-attachments/assets/c2751c79-1a2b-47d9-bf2e-1e4dd47e001b" />
   <img width="120" height="120" alt="introduction-to-iot" src="https://github.com/user-attachments/assets/4f9cafc5-24dc-4d8a-9e2a-9c6fa44daa6a" />
   <img width="120" height="120" alt="networking-basics" src="https://github.com/user-attachments/assets/3fcce691-fce4-43e0-b2ca-0de831622e27" />
+  <img width="120" height="120" alt="data-fundamentals" src="https://github.com/user-attachments/assets/4c8dae58-b938-437b-bf77-73d073714733" />
 </p>
 
 
