@@ -70,7 +70,7 @@
 <h3 align="center">🏅 LeetCode Badges</h3>
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&animated=true" alt="LeetCode Badges" />
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=NARENDRA_G_S&animated=true" alt="LeetCode Badges"/>
 </p>
 
 
